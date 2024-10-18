@@ -28,6 +28,8 @@ Clone the repo
 - model_awnn.mud
 - model_awnn.bin
 - model_awnn.param
+
+
 ซึ่งเราจะใช้แค่ model_awnn.bin และ model_awnn.param
 
 # 2. center_weight.bin
